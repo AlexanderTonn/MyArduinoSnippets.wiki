@@ -3,3 +3,11 @@ In this repository i want to save my high frequently used code snippets. I also 
 
 # Data Storage
 [Secure Digital Memory Card](https://github.com/AlexanderTonn/MyArduinoSnippets/wiki/SD-Card)
+
+# Real time clock (RTC)
+[DS3231](https://github.com/AlexanderTonn/MyArduinoSnippets/wiki/Real-Time-Clock-(RTC))
+
+# displays
+
+# My utilities
+
