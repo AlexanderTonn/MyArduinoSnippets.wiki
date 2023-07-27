@@ -7,7 +7,10 @@ In this repository i want to save my high frequently used code snippets. I also 
 # Real time clock (RTC)
 [DS3231](https://github.com/AlexanderTonn/MyArduinoSnippets/wiki/Real-Time-Clock-(RTC))
 
-# displays
+# Displays
+
+# Sensors
+[ADS1115](https://github.com/AlexanderTonn/MyArduinoSnippets/wiki/ADC-%E2%80%90-ADS1115)
 
 # My utilities
 
